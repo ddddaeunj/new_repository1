@@ -1,2 +1,6 @@
 hello
-kumoh national institute of technology
+KIT(kumoh national institute of technology)
+
+computer sciences
+c programming
+object-oriented programming
